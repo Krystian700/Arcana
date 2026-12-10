@@ -1,0 +1,50 @@
+id: archetype_reluctant_witness
+
+type: ARCHETYPE
+
+name: Reluctant Witness
+
+core_definition: >
+  Zwyczajna osoba zmuszona do obserwowania
+  wydarzeń wykraczających poza jej rozumienie,
+  często niechcąca uczestniczyć w odkrywaniu
+  tajemnicy.
+
+historical_note: >
+  Archetyp często wykorzystywany przez Le Fanu
+  jako perspektywa narracyjna dla opowieści
+  o zjawiskach nadnaturalnych.
+
+parent_ideas:
+
+  - idea_hidden_truth
+
+  - idea_unseen_influence
+
+common_motifs:
+
+  - motif_occult_investigation
+
+common_works:
+
+  - work_green_tea
+
+  - work_the_familiar
+
+related_authors:
+
+  - author_sheridan_le_fanu
+
+importance_notes: >
+  Archetyp wspierający, często wykorzystywany
+  do budowania niepewności i atmosfery grozy.
+
+influence_score: 82
+
+discovery_difficulty: INTERMEDIATE
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

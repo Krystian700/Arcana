@@ -1,0 +1,59 @@
+id: work_black_cat
+
+type: WORK
+
+title: The Black Cat
+
+author_id: author_edgar_allan_poe
+
+year: 1843
+
+work_type: SHORT_STORY
+
+public_domain: true
+
+reading_time_minutes: 20
+
+summary: >
+  Historia człowieka niszczonego przez
+  własne uzależnienia, agresję i poczucie winy.
+
+influence_score: 86
+
+discovery_difficulty: BEGINNER
+
+primary_ideas:
+
+  - idea_madness
+
+  - idea_human_fragility
+
+secondary_ideas: []
+
+primary_motifs:
+
+  - motif_obsession
+
+secondary_motifs:
+
+  - motif_guilt
+
+  - motif_unreliable_narrator
+
+primary_universes: []
+
+primary_locations: []
+
+related_paths:
+
+  - path_birth_of_cosmic_horror
+
+importance_notes: >
+  Jedno z najbardziej psychologicznych dzieł Poego,
+  pokazujące moralny i psychiczny rozkład bohatera.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

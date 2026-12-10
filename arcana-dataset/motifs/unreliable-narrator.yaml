@@ -1,0 +1,47 @@
+id: motif_unreliable_narrator
+
+type: MOTIF
+
+name: Niewiarygodny Narrator
+
+description: >
+  Narrator, którego relacja z wydarzeń
+  nie może zostać w pełni uznana za prawdziwą.
+  Odbiorca zmuszony jest samodzielnie oceniać,
+  które elementy opowieści są wiarygodne,
+  a które mogą wynikać z błędu, obsesji,
+  szaleństwa lub świadomego kłamstwa.
+
+parent_ideas:
+
+  - idea_madness
+
+  - idea_hidden_truth
+
+common_works:
+
+  - work_tell_tale_heart
+
+  - work_black_cat
+
+related_archetypes:
+
+  - archetype_unreliable_observer
+
+influence_score: 92
+
+discovery_difficulty: BEGINNER
+
+importance_notes: >
+  Jeden z najbardziej wpływowych motywów
+  nowoczesnej literatury grozy i psychologii.
+  Edgar Allan Poe doprowadził go do formy,
+  która później wpłynęła na niezliczonych
+  autorów horroru, kryminału i literatury
+  psychologicznej.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

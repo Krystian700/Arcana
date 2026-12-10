@@ -1,0 +1,36 @@
+id: motif_double_life
+
+type: MOTIF
+
+name: Double Life
+
+description: >
+  Współistnienie publicznej i ukrytej tożsamości,
+  prowadzące do stopniowego odkrywania
+  prawdziwej natury bohatera.
+
+parent_ideas:
+
+  - idea_dual_identity
+
+  - idea_hidden_truth
+
+common_works:
+
+  - work_uncle_silas
+
+related_archetypes:
+
+  - archetype_hidden_predator
+
+common_authors:
+
+  - author_sheridan_le_fanu
+
+influence_score: 79
+
+discovery_difficulty: INTERMEDIATE
+
+importance_notes: >
+  Motyw wspierający,
+  szczególnie istotny dla Uncle Silas.

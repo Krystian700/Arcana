@@ -1,0 +1,94 @@
+id: work_carmilla
+
+type: WORK
+
+title: Carmilla
+
+author_id: author_sheridan_le_fanu
+
+year: 1872
+
+work_type: NOVELLA
+
+public_domain: true
+
+reading_time_minutes: 180
+
+summary: >
+  Carmilla opowiada historię młodej Laury,
+  która nawiązuje bliską relację z tajemniczą
+  kobietą o imieniu Carmilla. Wraz z rozwojem
+  znajomości pojawiają się niewytłumaczalne
+  choroby, niepokojące sny oraz oznaki działania
+  siły ukrywającej swoją prawdziwą naturę.
+
+  Utwór należy do najważniejszych dzieł
+  w historii literatury grozy i stanowi jedno
+  z najwcześniejszych oraz najbardziej wpływowych
+  przedstawień wampiryzmu w literaturze nowoczesnej.
+
+  Carmilla rozwija charakterystyczne dla Le Fanu
+  tematy ukrytego zła, duchowej degradacji,
+  niewidzialnych wpływów oraz stopniowego odkrywania
+  rzeczywistości znajdującej się poza granicami
+  racjonalnego doświadczenia.
+
+influence_score: 95
+
+discovery_difficulty: INTERMEDIATE
+
+primary_ideas:
+
+  - idea_hidden_evil
+
+  - idea_spiritual_corruption
+
+secondary_ideas:
+
+  - idea_unseen_influence
+
+  - idea_dual_identity
+
+  - idea_hidden_truth
+
+  - idea_human_fragility
+
+primary_motifs:
+
+  - motif_supernatural_visitor
+
+  - motif_hidden_predator
+
+secondary_motifs:
+
+  - motif_slow_corruption
+
+  - motif_isolation
+
+  - motif_hidden_world
+
+primary_universes: []
+
+primary_locations: []
+
+related_paths:
+
+  - path_birth_of_cosmic_horror
+
+importance_notes: >
+  Carmilla jest referencyjnym dziełem klastra
+  Sheridan Le Fanu oraz jednym z najważniejszych
+  ogniw prowadzących od gotyckiej grozy XIX wieku
+  do późniejszej tradycji weird fiction.
+
+  Utwór wprowadza do Arcana kluczowe idee:
+  Hidden Evil, Spiritual Corruption oraz
+  Unseen Influence, które będą dalej rozwijane
+  przez Arthura Machena, Roberta W. Chambersa
+  i H.P. Lovecrafta.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

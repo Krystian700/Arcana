@@ -1,0 +1,83 @@
+id: idea_human_fragility
+
+type: IDEA
+
+name: Kruchość Człowieka
+
+core_definition: >
+  Człowiek jest istotą ograniczoną fizycznie,
+  psychicznie i moralnie. W obliczu czasu,
+  śmierci, natury, własnych słabości lub sił
+  przekraczających jego możliwości pozostaje
+  bezbronny i podatny na upadek.
+
+historical_note: >
+  Idea obecna w literaturze od starożytności,
+  jednak w grozie gotyckiej nabrała szczególnego
+  znaczenia. Twórczość Edgara Allana Poe często
+  przedstawia bohaterów ulegających własnym
+  słabościom, obsesjom lub destrukcyjnym emocjom.
+  W późniejszej weird fiction kruchość człowieka
+  została rozszerzona na wymiar kosmiczny,
+  stając się jednym z fundamentów twórczości
+  Lovecrafta.
+
+primary_authors:
+
+  - author_edgar_allan_poe
+
+  - author_hp_lovecraft
+
+secondary_authors:
+
+  - author_algernon_blackwood
+
+  - author_arthur_machen
+
+primary_paths:
+
+  - path_birth_of_cosmic_horror
+
+secondary_paths:
+
+  - path_history_of_forbidden_knowledge
+
+related_ideas:
+
+  - idea_madness
+
+  - idea_forbidden_knowledge
+
+  - idea_cosmic_indifference
+
+related_motifs:
+
+  - motif_inevitable_death
+
+  - motif_obsession
+
+  - motif_isolation
+
+related_archetypes:
+
+  - archetype_unreliable_observer
+
+  - archetype_fallen_aristocrat
+
+importance_notes: >
+  Idea stanowiąca jeden z filarów grozy
+  psychologicznej i kosmicznej. Jest obecna
+  zarówno w kameralnych historiach o upadku
+  jednostki, jak i w narracjach ukazujących
+  bezsilność całej ludzkości wobec rzeczywistości
+  przekraczającej jej możliwości poznawcze.
+
+influence_score: 88
+
+discovery_difficulty: BEGINNER
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

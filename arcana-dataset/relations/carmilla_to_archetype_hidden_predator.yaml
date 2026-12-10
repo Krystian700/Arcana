@@ -1,0 +1,28 @@
+relation_id: relation_carmilla_to_hidden_predator
+
+source: work_carmilla
+
+target: archetype_hidden_predator
+
+relation_type: INSTANCE_OF_ARCHETYPE
+
+weight: 98
+
+confidence: CONFIRMED
+
+importance: CORE
+
+sources:
+
+  - work_carmilla
+
+curator_comment: >
+  Carmilla stanowi jedną z najbardziej
+  charakterystycznych realizacji archetypu
+  Hidden Predator w całej tradycji grozy XIX wieku.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

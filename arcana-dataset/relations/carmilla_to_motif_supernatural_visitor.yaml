@@ -1,0 +1,28 @@
+relation_id: relation_carmilla_to_supernatural_visitor
+
+source: work_carmilla
+
+target: motif_supernatural_visitor
+
+relation_type: USES_MOTIF
+
+weight: 95
+
+confidence: CONFIRMED
+
+importance: CORE
+
+sources:
+
+  - work_carmilla
+
+curator_comment: >
+  Pojawienie się Carmilli jako tajemniczej
+  przybyszki jest głównym punktem inicjującym
+  rozwój wydarzeń.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

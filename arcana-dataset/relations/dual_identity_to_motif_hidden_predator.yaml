@@ -1,0 +1,29 @@
+relation_id: relation_dual_identity_to_hidden_predator
+
+source: idea_dual_identity
+
+target: motif_hidden_predator
+
+relation_type: EXPRESSED_BY
+
+weight: 86
+
+confidence: CONFIRMED
+
+importance: IMPORTANT
+
+sources:
+
+  - work_carmilla
+
+  - work_uncle_silas
+
+curator_comment: >
+  Ukryty drapieżnik funkcjonuje dzięki
+  rozdzieleniu prawdziwej i pozornej tożsamości.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

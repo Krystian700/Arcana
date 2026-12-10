@@ -1,0 +1,104 @@
+id: path_birth_of_cosmic_horror
+
+type: DISCOVERY_PATH
+
+name: Narodziny Kosmicznej Grozy
+
+description: >
+  Ścieżka śledząca ewolucję idei, motywów
+  i archetypów, które ostatecznie doprowadziły
+  do powstania kosmicznej grozy. Rozpoczyna się
+  od gotyckiej i psychologicznej grozy Edgara
+  Allana Poe, przechodzi przez rozwój weird
+  fiction końca XIX wieku i prowadzi do
+  twórczości H.P. Lovecrafta.
+
+difficulty: BEGINNER
+
+estimated_hours: 40
+
+main_ideas:
+
+  - idea_madness
+
+  - idea_hidden_truth
+
+  - idea_forbidden_knowledge
+
+  - idea_unknown_world
+
+  - idea_human_fragility
+
+supporting_ideas:
+
+  - idea_cosmic_indifference
+
+main_archetypes:
+
+  - archetype_unreliable_observer
+
+  - archetype_seeker_of_forbidden_truth
+
+  - archetype_lonely_explorer
+
+core_motifs:
+
+  - motif_unreliable_narrator
+
+  - motif_journey_into_unknown
+
+  - motif_hidden_world
+
+  - motif_forbidden_book
+
+nodes:
+
+  - author_edgar_allan_poe
+
+  - author_sheridan_le_fanu
+
+  - author_arthur_machen
+
+  - author_robert_w_chambers
+
+  - author_lord_dunsany
+
+  - author_hp_lovecraft
+
+key_works:
+
+  - work_fall_of_house_of_usher
+
+  - work_arthur_gordon_pym
+
+path_objectives:
+
+  - understand_emergence_of_psychological_horror
+
+  - understand_origins_of_weird_fiction
+
+  - trace_evolution_of_forbidden_knowledge
+
+  - trace_evolution_of_unknown_world
+
+completion_outcomes:
+
+  - discover_foundations_of_cosmic_horror
+
+  - understand_transition_from_gothic_horror_to_weird_fiction
+
+  - identify_key_ideas_of_lovecraftian_horror
+
+importance_notes: >
+  Podstawowa ścieżka eksploracyjna całej Arcany.
+  Łączy grozę gotycką, weird fiction i kosmiczną
+  grozę w jedną spójną historię rozwoju idei.
+  Stanowi rekomendowany punkt wejścia dla większości
+  użytkowników zainteresowanych historią horroru
+  i fantastyki grozy.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

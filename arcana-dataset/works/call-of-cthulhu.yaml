@@ -1,0 +1,25 @@
+id: work_call_of_cthulhu
+
+type: WORK
+
+title: The Call of Cthulhu
+
+author_id: author_hp_lovecraft
+
+year: 1928
+
+work_type: SHORT_STORY
+
+public_domain: true
+
+reading_time_minutes: 45
+
+summary: >
+  Klasyczne opowiadanie będące jednym
+  z fundamentów kosmicznej grozy.
+
+influence_score: 95
+
+discovery_difficulty: BEGINNER
+
+version: 1.1

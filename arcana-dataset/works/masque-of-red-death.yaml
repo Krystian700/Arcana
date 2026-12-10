@@ -1,0 +1,56 @@
+id: work_masque_of_red_death
+
+type: WORK
+
+title: The Masque of the Red Death
+
+author_id: author_edgar_allan_poe
+
+year: 1842
+
+work_type: SHORT_STORY
+
+public_domain: true
+
+reading_time_minutes: 20
+
+summary: >
+  Alegoryczna opowieść o nieuchronności śmierci
+  i złudzeniu kontroli nad losem.
+
+influence_score: 88
+
+discovery_difficulty: BEGINNER
+
+primary_ideas:
+
+  - idea_human_fragility
+
+secondary_ideas: []
+
+primary_motifs:
+
+  - motif_inevitable_death
+
+secondary_motifs:
+
+  - motif_isolation
+
+primary_universes: []
+
+primary_locations: []
+
+related_paths:
+
+  - path_birth_of_cosmic_horror
+
+importance_notes: >
+  Jedno z najbardziej symbolicznych dzieł Poego,
+  wielokrotnie interpretowane jako medytacja
+  nad śmiertelnością człowieka.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

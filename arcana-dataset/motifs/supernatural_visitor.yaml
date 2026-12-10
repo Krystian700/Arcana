@@ -1,0 +1,39 @@
+id: motif_supernatural_visitor
+
+type: MOTIF
+
+name: Supernatural Visitor
+
+description: >
+  Pojawienie się tajemniczej osoby lub istoty,
+  której obecność wprowadza do rzeczywistości
+  element nadnaturalny i destabilizuje
+  dotychczasowy porządek świata.
+
+parent_ideas:
+
+  - idea_hidden_evil
+
+  - idea_unseen_influence
+
+common_works:
+
+  - work_carmilla
+
+  - work_the_familiar
+
+related_archetypes:
+
+  - archetype_hidden_predator
+
+common_authors:
+
+  - author_sheridan_le_fanu
+
+influence_score: 91
+
+discovery_difficulty: INTERMEDIATE
+
+importance_notes: >
+  Jeden z najbardziej charakterystycznych
+  motywów twórczości Le Fanu.

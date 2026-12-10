@@ -1,0 +1,28 @@
+relation_id: relation_carmilla_to_reluctant_witness
+
+source: work_carmilla
+
+target: archetype_reluctant_witness
+
+relation_type: INSTANCE_OF_ARCHETYPE
+
+weight: 74
+
+confidence: PROBABLE
+
+importance: SUPPORTING
+
+sources:
+
+  - work_carmilla
+
+curator_comment: >
+  Narracja Laury częściowo realizuje archetyp
+  Reluctant Witness poprzez stopniowe odkrywanie
+  natury wydarzeń, których początkowo nie rozumie.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

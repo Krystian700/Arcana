@@ -1,0 +1,108 @@
+- relation_id: rel_poe_created_usher
+
+  source: author_edgar_allan_poe
+
+  target: work_fall_of_house_of_usher
+
+  relation_type: CREATED
+
+  weight: 100
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  sources:
+
+    - Publication records
+
+  curator_comment: >
+    Autor dzieła.
+
+  version: 1
+
+- relation_id: rel_poe_created_tell_tale_heart
+
+  source: author_edgar_allan_poe
+
+  target: work_tell_tale_heart
+
+  relation_type: CREATED
+
+  weight: 100
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  sources:
+
+    - Publication records
+
+  curator_comment: >
+    Autor dzieła.
+
+  version: 1
+
+- relation_id: rel_poe_created_black_cat
+
+  source: author_edgar_allan_poe
+
+  target: work_black_cat
+
+  relation_type: CREATED
+
+  weight: 100
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  sources:
+
+    - Publication records
+
+  curator_comment: >
+    Autor dzieła.
+
+  version: 1
+
+- relation_id: rel_poe_created_red_death
+
+  source: author_edgar_allan_poe
+
+  target: work_masque_of_red_death
+
+  relation_type: CREATED
+
+  weight: 100
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  sources:
+
+    - Publication records
+
+  version: 1
+
+- relation_id: rel_poe_created_pym
+
+  source: author_edgar_allan_poe
+
+  target: work_arthur_gordon_pym
+
+  relation_type: CREATED
+
+  weight: 100
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  sources:
+
+    - Publication records
+
+  version: 1

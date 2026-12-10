@@ -1,0 +1,75 @@
+id: archetype_unreliable_observer
+
+type: NARRATIVE_ARCHETYPE
+
+name: Niewiarygodny Obserwator
+
+description: >
+  Bohater lub narrator, którego relacja
+  z wydarzeń nie może zostać w pełni
+  uznana za wiarygodną. Ograniczenia
+  psychiczne, emocjonalne, moralne lub
+  poznawcze sprawiają, że odbiorca nigdy
+  nie ma całkowitej pewności, czy opisywana
+  rzeczywistość jest prawdziwa.
+
+related_ideas:
+
+  - idea_madness
+
+  - idea_hidden_truth
+
+  - idea_human_fragility
+
+common_motifs:
+
+  - motif_unreliable_narrator
+
+  - motif_obsession
+
+  - motif_guilt
+
+  - motif_isolation
+
+representative_authors:
+
+  - author_edgar_allan_poe
+
+secondary_authors:
+
+  - author_robert_w_chambers
+
+  - author_shirley_jackson
+
+  - author_ambrose_bierce
+
+representative_works:
+
+  - work_tell_tale_heart
+
+  - work_black_cat
+
+  - work_fall_of_house_of_usher
+
+primary_paths:
+
+  - path_birth_of_cosmic_horror
+
+secondary_paths: []
+
+importance_notes: >
+  Jeden z najważniejszych archetypów
+  grozy psychologicznej. Dzięki niemu
+  źródłem niepokoju staje się nie tylko
+  świat przedstawiony, ale również sam
+  sposób jego postrzegania. Edgar Allan Poe
+  uczynił ten archetyp jednym z fundamentów
+  nowoczesnego horroru psychologicznego.
+
+influence_score: 93
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

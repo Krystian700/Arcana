@@ -1,0 +1,49 @@
+id: archetype_corrupted_innocent
+
+type: ARCHETYPE
+
+name: Corrupted Innocent
+
+core_definition: >
+  Bohater początkowo niewinny lub bezbronny,
+  który stopniowo ulega duchowej, moralnej
+  lub psychicznej degradacji.
+
+historical_note: >
+  Archetyp charakterystyczny dla wielu opowieści
+  gotyckich i stanowiący ważny element
+  twórczości Le Fanu.
+
+parent_ideas:
+
+  - idea_spiritual_corruption
+
+  - idea_human_fragility
+
+common_motifs:
+
+  - motif_slow_corruption
+
+  - motif_possession
+
+common_works:
+
+  - work_carmilla
+
+related_authors:
+
+  - author_sheridan_le_fanu
+
+importance_notes: >
+  Ważny archetyp pozwalający modelować proces
+  stopniowej utraty integralności bohatera.
+
+influence_score: 90
+
+discovery_difficulty: INTERMEDIATE
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

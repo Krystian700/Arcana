@@ -1,0 +1,76 @@
+id: archetype_seeker_of_forbidden_truth
+
+type: NARRATIVE_ARCHETYPE
+
+name: Poszukiwacz Zakazanej Prawdy
+
+description: >
+  Bohater kierowany potrzebą odkrycia
+  ukrytej prawdy, nawet gdy zdobyta wiedza
+  prowadzi do cierpienia, szaleństwa,
+  utraty złudzeń lub przekroczenia granic
+  bezpiecznego ludzkiego poznania.
+
+related_ideas:
+
+  - idea_forbidden_knowledge
+
+  - idea_hidden_truth
+
+  - idea_unknown_world
+
+common_motifs:
+
+  - motif_forbidden_book
+
+  - motif_secret_manuscript
+
+  - motif_hidden_library
+
+  - motif_journey_into_unknown
+
+representative_authors:
+
+  - author_edgar_allan_poe
+
+  - author_arthur_machen
+
+  - author_hp_lovecraft
+
+secondary_authors:
+
+  - author_robert_w_chambers
+
+  - author_jorge_luis_borges
+
+representative_works:
+
+  - work_arthur_gordon_pym
+
+  - work_the_great_god_pan
+
+  - work_call_of_cthulhu
+
+primary_paths:
+
+  - path_birth_of_cosmic_horror
+
+  - path_history_of_forbidden_knowledge
+
+importance_notes: >
+  Jeden z najważniejszych archetypów całego
+  Arcana Knowledge Graph. Stanowi wspólny
+  mianownik dla licznych bohaterów weird fiction,
+  horroru i fantastyki eksploracyjnej.
+  Poszukiwacz Zakazanej Prawdy nie dąży
+  do zdobycia władzy ani bogactwa, lecz
+  do odkrycia ukrytej rzeczywistości,
+  niezależnie od ceny jaką będzie musiał zapłacić.
+
+influence_score: 91
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

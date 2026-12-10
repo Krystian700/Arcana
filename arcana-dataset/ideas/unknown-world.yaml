@@ -1,0 +1,85 @@
+id: idea_unknown_world
+
+type: IDEA
+
+name: Nieznany Świat
+
+core_definition: >
+  Istnieją obszary rzeczywistości pozostające
+  poza granicami ludzkiej wiedzy, map,
+  doświadczenia i zrozumienia. Ich odkrycie
+  prowadzi do konfrontacji z tajemnicą,
+  transformacji odkrywcy lub odkrycia
+  nowych wymiarów rzeczywistości.
+
+historical_note: >
+  Idea obecna w literaturze podróżniczej
+  i przygodowej, lecz w XIX wieku zaczęła
+  stopniowo przenikać do fantastyki i grozy.
+  W Arthur Gordon Pym Edgara Allana Poe
+  nieznane obszary świata stają się przestrzenią
+  tajemnicy i niepewności. W późniejszej
+  weird fiction idea ewoluuje w kierunku
+  nieznanych wymiarów, ukrytych światów
+  i rzeczywistości przekraczających ludzkie
+  pojmowanie.
+
+primary_authors:
+
+  - author_edgar_allan_poe
+
+  - author_lord_dunsany
+
+secondary_authors:
+
+  - author_hp_lovecraft
+
+  - author_william_hope_hodgson
+
+primary_paths:
+
+  - path_birth_of_cosmic_horror
+
+secondary_paths:
+
+  - path_dreamlands
+
+related_ideas:
+
+  - idea_hidden_truth
+
+  - idea_forbidden_knowledge
+
+  - idea_cosmic_indifference
+
+related_motifs:
+
+  - motif_journey_into_unknown
+
+  - motif_polar_mystery
+
+  - motif_lost_land
+
+related_archetypes:
+
+  - archetype_lonely_explorer
+
+  - archetype_seeker_of_forbidden_truth
+
+importance_notes: >
+  Idea stanowiąca pomost pomiędzy literaturą
+  przygodową, fantastyką i kosmiczną grozą.
+  W Arcana pełni szczególną rolę, ponieważ
+  łączy Poego z Dunsanym, Hodgsonem
+  i Lovecraftem, tworząc jeden z filarów
+  ścieżki Narodziny Kosmicznej Grozy.
+
+influence_score: 87
+
+discovery_difficulty: INTERMEDIATE
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

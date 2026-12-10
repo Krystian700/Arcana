@@ -1,0 +1,36 @@
+id: motif_possession
+
+type: MOTIF
+
+name: Possession
+
+description: >
+  Obecność lub wpływ obcej siły przejmującej
+  częściową kontrolę nad psychiką,
+  zachowaniem lub losem człowieka.
+
+parent_ideas:
+
+  - idea_unseen_influence
+
+  - idea_spiritual_corruption
+
+common_works:
+
+  - work_green_tea
+
+related_archetypes:
+
+  - archetype_corrupted_innocent
+
+common_authors:
+
+  - author_sheridan_le_fanu
+
+influence_score: 85
+
+discovery_difficulty: ADVANCED
+
+importance_notes: >
+  Charakterystyczny motyw opowieści
+  nadnaturalnych XIX wieku.

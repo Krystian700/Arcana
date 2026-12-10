@@ -1,0 +1,63 @@
+id: work_fall_of_house_of_usher
+
+type: WORK
+
+title: The Fall of the House of Usher
+
+author_id: author_edgar_allan_poe
+
+year: 1839
+
+work_type: SHORT_STORY
+
+public_domain: true
+
+reading_time_minutes: 35
+
+summary: >
+  Opowieść o upadku rodu Usherów oraz
+  stopniowym rozpadzie psychiki, rodziny
+  i miejsca zamieszkania.
+
+influence_score: 91
+
+discovery_difficulty: BEGINNER
+
+primary_ideas:
+
+  - idea_madness
+
+  - idea_human_fragility
+
+secondary_ideas:
+
+  - idea_hidden_truth
+
+primary_motifs:
+
+  - motif_abandoned_mansion
+
+  - motif_family_decay
+
+secondary_motifs:
+
+  - motif_isolation
+
+primary_universes: []
+
+primary_locations: []
+
+related_paths:
+
+  - path_birth_of_cosmic_horror
+
+importance_notes: >
+  Jedno z najważniejszych dzieł gotyckiej grozy.
+  Silnie wpłynęło na rozwój motywu rozpadu
+  psychicznego i rodzinnej dekadencji.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

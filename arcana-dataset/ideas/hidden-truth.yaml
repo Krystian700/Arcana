@@ -1,0 +1,85 @@
+id: idea_hidden_truth
+
+type: IDEA
+
+name: Ukryta Prawda
+
+core_definition: >
+  Pod powierzchnią codziennej rzeczywistości
+  istnieje głębsza prawda, której odkrycie
+  zmienia sposób postrzegania świata.
+  Prawda ta może być przerażająca,
+  transformująca lub całkowicie podważać
+  wcześniejsze przekonania bohatera.
+
+historical_note: >
+  Idea obecna w literaturze gotyckiej i
+  romantycznej, lecz szczególnie rozwinięta
+  przez Edgara Allana Poe. W późniejszej
+  weird fiction została przekształcona
+  w koncepcję ukrytej rzeczywistości,
+  tajemniczych wymiarów, zapomnianych
+  historii oraz kosmicznych prawd
+  przekraczających ludzkie rozumienie.
+
+primary_authors:
+
+  - author_edgar_allan_poe
+
+  - author_arthur_machen
+
+secondary_authors:
+
+  - author_robert_w_chambers
+
+  - author_hp_lovecraft
+
+  - author_jorge_luis_borges
+
+primary_paths:
+
+  - path_birth_of_cosmic_horror
+
+secondary_paths:
+
+  - path_history_of_forbidden_knowledge
+
+related_ideas:
+
+  - idea_forbidden_knowledge
+
+  - idea_unknown_world
+
+  - idea_madness
+
+related_motifs:
+
+  - motif_hidden_library
+
+  - motif_secret_manuscript
+
+  - motif_hidden_world
+
+related_archetypes:
+
+  - archetype_seeker_of_forbidden_truth
+
+  - archetype_lonely_explorer
+
+importance_notes: >
+  Jedna z najważniejszych idei łączących
+  grozę gotycką, weird fiction i kosmiczną
+  grozę. Stanowi fundament narracji
+  opartych na odkrywaniu tajemnicy,
+  stopniowym odsłanianiu rzeczywistości
+  i konfrontacji z ukrytą prawdą.
+
+influence_score: 90
+
+discovery_difficulty: BEGINNER
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

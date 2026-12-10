@@ -1,0 +1,73 @@
+id: archetype_fallen_aristocrat
+
+type: NARRATIVE_ARCHETYPE
+
+name: Upadły Arystokrata
+
+description: >
+  Bohater pochodzący z uprzywilejowanej warstwy
+  społecznej, którego życie, ród, majątek,
+  pozycja lub psychika znajdują się w stanie
+  nieodwracalnego rozkładu. Archetyp ten
+  często symbolizuje schyłek epoki, degenerację
+  wartości oraz nieuchronność upadku.
+
+related_ideas:
+
+  - idea_human_fragility
+
+  - idea_madness
+
+  - idea_hidden_truth
+
+common_motifs:
+
+  - motif_family_decay
+
+  - motif_abandoned_mansion
+
+  - motif_isolation
+
+  - motif_inevitable_death
+
+representative_authors:
+
+  - author_edgar_allan_poe
+
+secondary_authors:
+
+  - author_sheridan_le_fanu
+
+  - author_mervyn_peake
+
+  - author_clark_ashton_smith
+
+representative_works:
+
+  - work_fall_of_house_of_usher
+
+  - work_masque_of_red_death
+
+primary_paths:
+
+  - path_birth_of_cosmic_horror
+
+secondary_paths: []
+
+importance_notes: >
+  Jeden z fundamentalnych archetypów
+  grozy gotyckiej. W twórczości Edgara Allana Poe
+  archetyp ten osiąga klasyczną postać poprzez
+  przedstawienie rodów i jednostek znajdujących się
+  w stanie psychicznej, moralnej oraz fizycznej
+  degeneracji. W Arcana stanowi ważny pomost
+  między gotycyzmem XIX wieku a późniejszą
+  literaturą dekadencji, weird fiction i dark fantasy.
+
+influence_score: 84
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

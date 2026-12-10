@@ -1,0 +1,54 @@
+id: motif_abandoned_mansion
+
+type: MOTIF
+
+name: Opuszczona Rezydencja
+
+description: >
+  Opuszczony lub odizolowany dom, dwór,
+  zamek albo posiadłość stanowiąca fizyczne
+  ucieleśnienie rozkładu, tajemnicy,
+  zapomnianej historii i ukrytych sekretów.
+  Miejsce często odzwierciedla stan psychiczny
+  bohaterów lub los całego rodu.
+
+parent_ideas:
+
+  - idea_hidden_truth
+
+  - idea_human_fragility
+
+common_works:
+
+  - work_fall_of_house_of_usher
+
+related_archetypes:
+
+  - archetype_fallen_aristocrat
+
+common_authors:
+
+  - author_edgar_allan_poe
+
+  - author_sheridan_le_fanu
+
+  - author_arthur_machen
+
+influence_score: 80
+
+discovery_difficulty: BEGINNER
+
+importance_notes: >
+  Jeden z najbardziej charakterystycznych
+  motywów literatury gotyckiej. W Arcana pełni
+  rolę pomostu między grozą gotycką XIX wieku
+  a późniejszą weird fiction. Rezydencja nie
+  jest jedynie miejscem akcji, lecz aktywnym
+  elementem narracji odzwierciedlającym rozpad
+  psychiczny, rodzinny lub cywilizacyjny.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

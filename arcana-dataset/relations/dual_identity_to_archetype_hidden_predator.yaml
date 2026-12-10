@@ -1,0 +1,30 @@
+relation_id: relation_dual_identity_to_hidden_predator
+
+source: idea_dual_identity
+
+target: archetype_hidden_predator
+
+relation_type: EXPRESSED_BY
+
+weight: 91
+
+confidence: CONFIRMED
+
+importance: CORE
+
+sources:
+
+  - work_carmilla
+
+  - work_uncle_silas
+
+curator_comment: >
+  Hidden Predator funkcjonuje dzięki
+  rozdzieleniu pozornej i rzeczywistej
+  natury bohatera.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

@@ -1,0 +1,23 @@
+relation_types:
+
+  - INFLUENCED
+
+  - CREATED
+
+  - BELONGS_TO
+
+  - EMBODIES
+
+  - USES_MOTIF
+
+  - INSTANCE_OF_ARCHETYPE
+
+  - MEMBER_OF_MOVEMENT
+
+  - PART_OF_PATH
+
+  - LEADS_TO
+
+  - RELATED_TO
+
+  - EVOLVES_INTO

@@ -1,0 +1,30 @@
+relation_id: relation_unseen_influence_to_reluctant_witness
+
+source: idea_unseen_influence
+
+target: archetype_reluctant_witness
+
+relation_type: EXPRESSED_BY
+
+weight: 84
+
+confidence: CONFIRMED
+
+importance: IMPORTANT
+
+sources:
+
+  - work_green_tea
+
+  - work_the_familiar
+
+curator_comment: >
+  Reluctant Witness doświadcza działania
+  niewidzialnych sił bez aktywnego poszukiwania
+  kontaktu z nimi.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

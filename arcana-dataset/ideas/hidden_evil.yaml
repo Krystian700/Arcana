@@ -1,0 +1,63 @@
+
+id: idea_hidden_evil
+
+type: IDEA
+
+name: Hidden Evil
+
+core_definition: >
+  Zło funkcjonujące pod pozorem normalności,
+  niewidoczne lub nierozpoznane przez otoczenie,
+  ujawniające się stopniowo wraz z rozwojem narracji.
+
+historical_note: >
+  Idea szczególnie istotna dla twórczości
+  Sheridan Le Fanu. Stanowi pomost pomiędzy
+  gotycką tradycją tajemnicy a późniejszą
+  tradycją weird fiction.
+
+primary_authors:
+
+  - author_sheridan_le_fanu
+
+secondary_authors:
+
+  - author_arthur_machen
+
+  - author_robert_w_chambers
+
+primary_paths:
+
+  - path_birth_of_cosmic_horror
+
+secondary_paths: []
+
+related_ideas:
+
+  - idea_hidden_truth
+
+  - idea_spiritual_corruption
+
+related_motifs:
+
+  - motif_hidden_predator
+
+  - motif_supernatural_visitor
+
+related_archetypes:
+
+  - archetype_hidden_predator
+
+importance_notes: >
+  Jedna z najważniejszych nowych idei
+  wprowadzanych przez klaster Le Fanu.
+
+influence_score: 88
+
+discovery_difficulty: INTERMEDIATE
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

@@ -1,0 +1,37 @@
+id: motif_hidden_predator
+
+type: MOTIF
+
+name: Hidden Predator
+
+description: >
+  Zagrożenie ukrywające swoją prawdziwą naturę,
+  funkcjonujące pod pozorem normalności
+  lub niewinności.
+
+parent_ideas:
+
+  - idea_hidden_evil
+
+  - idea_dual_identity
+
+common_works:
+
+  - work_carmilla
+
+  - work_uncle_silas
+
+related_archetypes:
+
+  - archetype_hidden_predator
+
+common_authors:
+
+  - author_sheridan_le_fanu
+
+influence_score: 93
+
+discovery_difficulty: INTERMEDIATE
+
+importance_notes: >
+  Kluczowy motyw klastra Le Fanu.

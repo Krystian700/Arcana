@@ -1,0 +1,28 @@
+relation_id: relation_carmilla_to_possession
+
+source: work_carmilla
+
+target: motif_possession
+
+relation_type: USES_MOTIF
+
+weight: 76
+
+confidence: PROBABLE
+
+importance: SUPPORTING
+
+sources:
+
+  - work_carmilla
+
+curator_comment: >
+  Wpływ Carmilli na ofiarę można interpretować
+  jako częściową formę przejęcia kontroli
+  nad jej życiem i wolą.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

@@ -1,0 +1,290 @@
+- relation_id: rel_madness_unreliable_narrator
+
+  source: idea_madness
+
+  target: motif_unreliable_narrator
+
+  relation_type: EXPRESSED_BY
+
+  weight: 100
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  curator_comment: >
+    Jedna z najważniejszych manifestacji idei
+    Szaleństwa w literaturze psychologicznej.
+
+  version: 1
+
+---
+
+- relation_id: rel_madness_obsession
+
+  source: idea_madness
+
+  target: motif_obsession
+
+  relation_type: EXPRESSED_BY
+
+  weight: 95
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  curator_comment: >
+    Obsesja jest częstą ścieżką prowadzącą
+    bohatera ku utracie kontroli i rozpadowi
+    psychicznemu.
+
+  version: 1
+
+---
+
+- relation_id: rel_madness_guilt
+
+  source: idea_madness
+
+  target: motif_guilt
+
+  relation_type: EXPRESSED_BY
+
+  weight: 88
+
+  confidence: CONFIRMED
+
+  importance: IMPORTANT
+
+  version: 1
+
+---
+
+- relation_id: rel_hidden_truth_hidden_world
+
+  source: idea_hidden_truth
+
+  target: motif_hidden_world
+
+  relation_type: EXPRESSED_BY
+
+  weight: 98
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  curator_comment: >
+    Ukryty Świat jest jedną z najbardziej
+    naturalnych narracyjnych realizacji
+    idei Ukrytej Prawdy.
+
+  version: 1
+
+---
+
+- relation_id: rel_hidden_truth_abandoned_mansion
+
+  source: idea_hidden_truth
+
+  target: motif_abandoned_mansion
+
+  relation_type: EXPRESSED_BY
+
+  weight: 82
+
+  confidence: CONFIRMED
+
+  importance: IMPORTANT
+
+  version: 1
+
+---
+
+- relation_id: rel_hidden_truth_isolation
+
+  source: idea_hidden_truth
+
+  target: motif_isolation
+
+  relation_type: EXPRESSED_BY
+
+  weight: 80
+
+  confidence: CONFIRMED
+
+  importance: IMPORTANT
+
+  version: 1
+
+---
+
+- relation_id: rel_fragility_family_decay
+
+  source: idea_human_fragility
+
+  target: motif_family_decay
+
+  relation_type: EXPRESSED_BY
+
+  weight: 95
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  curator_comment: >
+    Degeneracja Rodu należy do najbardziej
+    klasycznych literackich reprezentacji
+    kruchości człowieka i struktur społecznych.
+
+  version: 1
+
+---
+
+- relation_id: rel_fragility_inevitable_death
+
+  source: idea_human_fragility
+
+  target: motif_inevitable_death
+
+  relation_type: EXPRESSED_BY
+
+  weight: 99
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  version: 1
+
+---
+
+- relation_id: rel_fragility_shipwreck
+
+  source: idea_human_fragility
+
+  target: motif_shipwreck
+
+  relation_type: EXPRESSED_BY
+
+  weight: 86
+
+  confidence: CONFIRMED
+
+  importance: IMPORTANT
+
+  version: 1
+
+---
+
+- relation_id: rel_fragility_survival
+
+  source: idea_human_fragility
+
+  target: motif_survival
+
+  relation_type: EXPRESSED_BY
+
+  weight: 84
+
+  confidence: CONFIRMED
+
+  importance: IMPORTANT
+
+  version: 1
+
+---
+
+- relation_id: rel_forbidden_hidden_world
+
+  source: idea_forbidden_knowledge
+
+  target: motif_hidden_world
+
+  relation_type: EXPRESSED_BY
+
+  weight: 85
+
+  confidence: CONFIRMED
+
+  importance: IMPORTANT
+
+  version: 1
+
+---
+
+- relation_id: rel_unknown_journey
+
+  source: idea_unknown_world
+
+  target: motif_journey_into_unknown
+
+  relation_type: EXPRESSED_BY
+
+  weight: 100
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  curator_comment: >
+    Najbardziej charakterystyczna narracyjna
+    manifestacja idei Nieznanego Świata.
+
+  version: 1
+
+---
+
+- relation_id: rel_unknown_shipwreck
+
+  source: idea_unknown_world
+
+  target: motif_shipwreck
+
+  relation_type: EXPRESSED_BY
+
+  weight: 80
+
+  confidence: CONFIRMED
+
+  importance: IMPORTANT
+
+  version: 1
+
+---
+
+- relation_id: rel_unknown_polar_mystery
+
+  source: idea_unknown_world
+
+  target: motif_polar_mystery
+
+  relation_type: EXPRESSED_BY
+
+  weight: 92
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  version: 1
+
+---
+
+- relation_id: rel_unknown_hidden_world
+
+  source: idea_unknown_world
+
+  target: motif_hidden_world
+
+  relation_type: EXPRESSED_BY
+
+  weight: 94
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  version: 1

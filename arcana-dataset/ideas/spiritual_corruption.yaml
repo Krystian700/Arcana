@@ -1,0 +1,60 @@
+id: idea_spiritual_corruption
+
+type: IDEA
+
+name: Spiritual Corruption
+
+core_definition: >
+  Stopniowa degradacja duszy, moralności
+  lub wewnętrznej integralności człowieka
+  pod wpływem sił zewnętrznych lub własnych
+  słabości.
+
+historical_note: >
+  Motyw często obecny w twórczości Le Fanu,
+  później rozwijany przez wielu autorów
+  grozy i weird fiction.
+
+primary_authors:
+
+  - author_sheridan_le_fanu
+
+secondary_authors:
+
+  - author_arthur_machen
+
+primary_paths:
+
+  - path_birth_of_cosmic_horror
+
+secondary_paths: []
+
+related_ideas:
+
+  - idea_hidden_evil
+
+  - idea_human_fragility
+
+related_motifs:
+
+  - motif_slow_corruption
+
+  - motif_possession
+
+related_archetypes:
+
+  - archetype_corrupted_innocent
+
+importance_notes: >
+  Kluczowa idea dla Carmilli oraz wielu
+  późniejszych dzieł gotyckiej grozy.
+
+influence_score: 89
+
+discovery_difficulty: INTERMEDIATE
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

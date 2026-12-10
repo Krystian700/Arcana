@@ -1,0 +1,28 @@
+relation_id: relation_carmilla_to_hidden_evil
+
+source: work_carmilla
+
+target: idea_hidden_evil
+
+relation_type: EMBODIES
+
+weight: 97
+
+confidence: CONFIRMED
+
+importance: CORE
+
+sources:
+
+  - work_carmilla
+
+curator_comment: >
+  Carmilla stanowi jedną z najpełniejszych
+  realizacji idei Hidden Evil w twórczości
+  Sheridan Le Fanu.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

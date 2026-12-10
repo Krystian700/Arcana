@@ -1,0 +1,53 @@
+id: movement_gothic_horror
+
+type: MOVEMENT
+
+name: Gothic Horror
+
+description: >
+  Nurt literacki rozwijający się od końca XVIII wieku,
+  koncentrujący się na tajemnicy, dekadencji,
+  ruinach, izolacji, rodzinnych sekretach,
+  nadprzyrodzoności oraz psychologicznych źródłach
+  grozy. Gothic Horror stworzył fundament dla
+  późniejszej grozy psychologicznej, weird fiction
+  oraz kosmicznego horroru.
+
+timeline:
+
+  start_year: 1764
+
+  end_year: null
+
+primary_authors:
+
+  - author_horace_walpole
+
+  - author_ann_radcliffe
+
+  - author_edgar_allan_poe
+
+secondary_authors:
+
+  - author_sheridan_le_fanu
+
+  - author_bram_stoker
+
+representative_works:
+
+  - work_fall_of_house_of_usher
+
+influence_score: 98
+
+importance_notes: >
+  Gothic Horror stanowi jeden z najważniejszych
+  korzeni całego Arcana Knowledge Graph.
+  Z tego nurtu wyrosły liczne idee, motywy
+  i archetypy rozwijane później przez
+  weird fiction oraz kosmiczną grozę.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

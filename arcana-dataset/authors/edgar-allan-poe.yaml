@@ -1,0 +1,88 @@
+id: author_edgar_allan_poe
+
+type: AUTHOR
+
+name: Edgar Allan Poe
+
+birth_year: 1809
+
+death_year: 1849
+
+country: USA
+
+summary: >
+  Amerykański pisarz, poeta i krytyk literacki.
+  Jeden z najważniejszych prekursorów współczesnej
+  grozy psychologicznej, weird fiction oraz literatury
+  eksplorującej motywy szaleństwa, tajemnicy
+  i ukrytej prawdy.
+
+primary_ideas:
+
+  - idea_madness
+
+  - idea_hidden_truth
+
+secondary_ideas:
+
+  - idea_human_fragility
+
+  - idea_forbidden_knowledge
+
+primary_archetypes:
+
+  - archetype_unreliable_observer
+
+secondary_archetypes:
+
+  - archetype_fallen_aristocrat
+
+  - archetype_seeker_of_forbidden_truth
+
+key_works:
+
+  - work_fall_of_house_of_usher
+
+  - work_tell_tale_heart
+
+  - work_black_cat
+
+  - work_masque_of_red_death
+
+  - work_arthur_gordon_pym
+
+primary_movements:
+
+  - movement_gothic_horror
+
+secondary_movements:
+
+  - movement_weird_fiction
+
+tags:
+
+  - horror
+
+  - gothic
+
+  - mystery
+
+  - weird-fiction
+
+importance_notes: >
+  Edgar Allan Poe stanowi główny punkt wejścia
+  do ścieżki Narodziny Kosmicznej Grozy.
+  Jego twórczość wywarła silny wpływ na rozwój
+  grozy psychologicznej, weird fiction
+  oraz późniejszą twórczość H.P. Lovecrafta,
+  Arthura Machena i Roberta W. Chambersa.
+
+influence_score: 100
+
+discovery_difficulty: BEGINNER
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

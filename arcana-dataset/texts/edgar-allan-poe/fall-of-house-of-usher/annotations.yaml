@@ -1,0 +1,33 @@
+annotations:
+
+  - id: ann_001
+
+    section: chapter_01
+
+    start_line: 120
+
+    end_line: 158
+
+    idea:
+
+      - idea_unknown_world
+
+    confidence: CONFIRMED
+
+    note: >
+      Pierwsza wyraźna ekspresja idei
+      Nieznanego Świata.
+
+  - id: ann_002
+
+    section: chapter_22
+
+    start_line: 8410
+
+    end_line: 8470
+
+    archetype:
+
+      - archetype_lonely_explorer
+
+    confidence: CONFIRMED

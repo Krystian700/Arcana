@@ -1,0 +1,87 @@
+- relation_id: rel_poe_madness
+
+  source: author_edgar_allan_poe
+
+  target: idea_madness
+
+  relation_type: EMBODIES
+
+  weight: 96
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  curator_comment: >
+    Jedna z najbardziej charakterystycznych
+    idei całej twórczości Poego.
+
+  version: 1
+
+- relation_id: rel_poe_hidden_truth
+
+  source: author_edgar_allan_poe
+
+  target: idea_hidden_truth
+
+  relation_type: EMBODIES
+
+  weight: 93
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  version: 1
+
+- relation_id: rel_poe_human_fragility
+
+  source: author_edgar_allan_poe
+
+  target: idea_human_fragility
+
+  relation_type: EMBODIES
+
+  weight: 88
+
+  confidence: CONFIRMED
+
+  importance: IMPORTANT
+
+  version: 1
+
+- relation_id: rel_poe_forbidden_knowledge
+
+  source: author_edgar_allan_poe
+
+  target: idea_forbidden_knowledge
+
+  relation_type: EMBODIES
+
+  weight: 72
+
+  confidence: PROBABLE
+
+  importance: IMPORTANT
+
+  version: 1
+
+- relation_id: rel_poe_unknown_world
+
+  source: author_edgar_allan_poe
+
+  target: idea_unknown_world
+
+  relation_type: EMBODIES
+
+  weight: 65
+
+  confidence: CONFIRMED
+
+  importance: SUPPORTING
+
+  curator_comment: >
+    Idea obecna przede wszystkim w
+    Arthur Gordon Pym.
+
+  version: 1

@@ -1,0 +1,60 @@
+id: motif_hidden_world
+
+type: MOTIF
+
+name: Ukryty Świat
+
+description: >
+  Istnienie rzeczywistości pozostającej
+  niewidocznej lub niedostępnej dla większości
+  ludzi. Ukryty świat może funkcjonować równolegle
+  do codziennej rzeczywistości, być zapomnianą
+  krainą, odrębnym wymiarem, ukrytą społecznością
+  lub warstwą istnienia dostrzegalną dopiero po
+  zdobyciu odpowiedniej wiedzy lub doświadczenia.
+
+parent_ideas:
+
+  - idea_hidden_truth
+
+  - idea_unknown_world
+
+common_works:
+
+  - work_arthur_gordon_pym
+
+related_archetypes:
+
+  - archetype_lonely_explorer
+
+  - archetype_seeker_of_forbidden_truth
+
+common_authors:
+
+  - author_edgar_allan_poe
+
+  - author_lord_dunsany
+
+  - author_arthur_machen
+
+  - author_howard_phillips_lovecraft
+
+influence_score: 86
+
+discovery_difficulty: INTERMEDIATE
+
+importance_notes: >
+  Jeden z podstawowych motywów fantasy,
+  weird fiction i literatury eksploracyjnej.
+  Motyw Ukrytego Świata pozwala autorom
+  stopniowo odsłaniać nową rzeczywistość,
+  ukazując czytelnikowi, że znany świat
+  stanowi jedynie fragment większej całości.
+  W Arcana pełni rolę pomostu między ideą
+  Ukrytej Prawdy a ideą Nieznanego Świata.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

@@ -1,0 +1,59 @@
+id: work_tell_tale_heart
+
+type: WORK
+
+title: The Tell-Tale Heart
+
+author_id: author_edgar_allan_poe
+
+year: 1843
+
+work_type: SHORT_STORY
+
+public_domain: true
+
+reading_time_minutes: 15
+
+summary: >
+  Narrator próbuje dowieść własnej poczytalności,
+  jednocześnie ujawniając własne szaleństwo.
+
+influence_score: 89
+
+discovery_difficulty: BEGINNER
+
+primary_ideas:
+
+  - idea_madness
+
+secondary_ideas:
+
+  - idea_hidden_truth
+
+primary_motifs:
+
+  - motif_unreliable_narrator
+
+  - motif_obsession
+
+secondary_motifs:
+
+  - motif_guilt
+
+primary_universes: []
+
+primary_locations: []
+
+related_paths:
+
+  - path_birth_of_cosmic_horror
+
+importance_notes: >
+  Klasyczny przykład niewiarygodnego narratora
+  i psychologicznej grozy.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

@@ -1,0 +1,36 @@
+id: motif_slow_corruption
+
+type: MOTIF
+
+name: Slow Corruption
+
+description: >
+  Stopniowa degradacja psychiczna,
+  moralna lub duchowa postępująca
+  niemal niezauważalnie przez długi czas.
+
+parent_ideas:
+
+  - idea_spiritual_corruption
+
+  - idea_human_fragility
+
+common_works:
+
+  - work_carmilla
+
+related_archetypes:
+
+  - archetype_corrupted_innocent
+
+common_authors:
+
+  - author_sheridan_le_fanu
+
+influence_score: 90
+
+discovery_difficulty: INTERMEDIATE
+
+importance_notes: >
+  Kluczowy motyw pozwalający modelować
+  duchową degradację bohaterów.

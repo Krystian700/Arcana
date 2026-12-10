@@ -1,0 +1,102 @@
+id: author_sheridan_le_fanu
+
+type: AUTHOR
+
+name: Sheridan Le Fanu
+
+birth_year: 1814
+
+death_year: 1873
+
+country: Ireland
+
+summary: >
+  Sheridan Le Fanu był irlandzkim pisarzem,
+  jednym z najważniejszych twórców grozy gotyckiej
+  XIX wieku i kluczowym ogniwem pomiędzy
+  psychologiczną grozą Edgara Allana Poe
+  a późniejszą tradycją weird fiction
+  rozwijaną przez Arthura Machena oraz H.P. Lovecrafta.
+
+  Jego twórczość koncentruje się wokół ukrytego zła,
+  niewidzialnych wpływów, duchowej degradacji,
+  tajemnic rodzinnych oraz stopniowego odkrywania
+  rzeczywistości znajdującej się poza granicami
+  codziennego doświadczenia.
+
+primary_ideas:
+
+  - idea_hidden_evil
+
+  - idea_unseen_influence
+
+secondary_ideas:
+
+  - idea_spiritual_corruption
+
+  - idea_dual_identity
+
+  - idea_hidden_truth
+
+  - idea_human_fragility
+
+primary_archetypes:
+
+  - archetype_occult_investigator
+
+  - archetype_hidden_predator
+
+secondary_archetypes:
+
+  - archetype_corrupted_innocent
+
+  - archetype_reluctant_witness
+
+key_works:
+
+  - work_carmilla
+
+  - work_green_tea
+
+  - work_the_familiar
+
+  - work_uncle_silas
+
+primary_movements:
+
+  - movement_gothic_horror
+
+secondary_movements:
+
+  - movement_weird_fiction
+
+tags:
+
+  - gothic_horror
+
+  - psychological_horror
+
+  - supernatural_fiction
+
+  - vampire_fiction
+
+  - weird_fiction_precursor
+
+importance_notes: >
+  Sheridan Le Fanu pełni w Arcana rolę autora
+  przejściowego pomiędzy gotycką grozą Poego
+  a nowoczesną tradycją weird fiction.
+
+  Jego twórczość stanowi jedno z najważniejszych
+  źródeł późniejszych motywów rozwijanych przez
+  Machena, Chambersa i Lovecrafta.
+
+influence_score: 91
+
+discovery_difficulty: INTERMEDIATE
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

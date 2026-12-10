@@ -1,0 +1,55 @@
+id: motif_family_decay
+
+type: MOTIF
+
+name: Degeneracja Rodu
+
+description: >
+  Stopniowy biologiczny, psychiczny,
+  społeczny lub moralny upadek rodziny,
+  dynastii lub rodu. Motyw ten często
+  symbolizuje schyłek całej epoki,
+  utratę dawnych wartości oraz nieuchronność
+  rozpadu struktur, które przez długi czas
+  wydawały się trwałe.
+
+parent_ideas:
+
+  - idea_human_fragility
+
+  - idea_hidden_truth
+
+common_works:
+
+  - work_fall_of_house_of_usher
+
+related_archetypes:
+
+  - archetype_fallen_aristocrat
+
+common_authors:
+
+  - author_edgar_allan_poe
+
+  - author_sheridan_le_fanu
+
+  - author_clark_ashton_smith
+
+influence_score: 85
+
+discovery_difficulty: BEGINNER
+
+importance_notes: >
+  Jeden z kluczowych motywów literatury
+  gotyckiej. W Arcana pełni rolę pomostu
+  między grozą psychologiczną a narracjami
+  o schyłku rodów, cywilizacji i światów.
+  W The Fall of the House of Usher motyw ten
+  osiąga jedną z najbardziej wpływowych
+  realizacji w historii literatury grozy.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

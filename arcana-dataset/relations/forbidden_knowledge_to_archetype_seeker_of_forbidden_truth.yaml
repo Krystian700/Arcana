@@ -1,0 +1,63 @@
+- relation_id: rel_forbidden_truth_seeker
+
+  source: idea_forbidden_knowledge
+
+  target: archetype_seeker_of_forbidden_truth
+
+  relation_type: EXPRESSED_BY
+
+  weight: 97
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  version: 1
+
+- relation_id: rel_unknown_lonely_explorer
+
+  source: idea_unknown_world
+
+  target: archetype_lonely_explorer
+
+  relation_type: EXPRESSED_BY
+
+  weight: 99
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  version: 1
+
+- relation_id: rel_madness_unreliable_observer
+
+  source: idea_madness
+
+  target: archetype_unreliable_observer
+
+  relation_type: EXPRESSED_BY
+
+  weight: 100
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  version: 1
+
+- relation_id: rel_fragility_fallen_aristocrat
+
+  source: idea_human_fragility
+
+  target: archetype_fallen_aristocrat
+
+  relation_type: EXPRESSED_BY
+
+  weight: 91
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  version: 1

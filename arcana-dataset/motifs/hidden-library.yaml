@@ -1,0 +1,42 @@
+id: motif_hidden_library
+
+type: MOTIF
+
+name: Ukryta Biblioteka
+
+description: >
+  Niedostępne lub zapomniane miejsce
+  przechowujące wiedzę niedostępną dla
+  większości ludzi.
+
+parent_ideas:
+
+  - idea_forbidden_knowledge
+
+  - idea_hidden_truth
+
+common_works: []
+
+related_archetypes:
+
+  - archetype_seeker_of_forbidden_truth
+
+common_authors:
+
+  - author_jorge_luis_borges
+
+  - author_umberto_eco
+
+influence_score: 84
+
+discovery_difficulty: INTERMEDIATE
+
+importance_notes: >
+  Jeden z podstawowych motywów narracji
+  o odkrywaniu ukrytej wiedzy.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

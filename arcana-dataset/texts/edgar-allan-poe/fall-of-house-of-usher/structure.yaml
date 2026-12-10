@@ -1,0 +1,17 @@
+sections:
+
+  - id: chapter_01
+
+    title: Chapter I
+
+    start_line: 1
+
+    end_line: 420
+
+  - id: chapter_02
+
+    title: Chapter II
+
+    start_line: 421
+
+    end_line: 850

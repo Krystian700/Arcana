@@ -1,0 +1,50 @@
+id: archetype_hidden_predator
+
+type: ARCHETYPE
+
+name: Hidden Predator
+
+core_definition: >
+  Istota lub człowiek ukrywający swoją prawdziwą
+  naturę pod pozorem normalności, niewinności
+  lub społecznej akceptacji.
+
+historical_note: >
+  Jeden z najważniejszych archetypów twórczości
+  Sheridan Le Fanu, szczególnie widoczny
+  w Carmilli.
+
+parent_ideas:
+
+  - idea_hidden_evil
+
+  - idea_dual_identity
+
+common_motifs:
+
+  - motif_hidden_predator
+
+  - motif_supernatural_visitor
+
+common_works:
+
+  - work_carmilla
+
+  - work_uncle_silas
+
+related_authors:
+
+  - author_sheridan_le_fanu
+
+importance_notes: >
+  Kluczowy archetyp klastra Le Fanu.
+
+influence_score: 94
+
+discovery_difficulty: INTERMEDIATE
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

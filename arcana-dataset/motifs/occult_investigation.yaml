@@ -1,0 +1,37 @@
+
+id: motif_occult_investigation
+
+type: MOTIF
+
+name: Occult Investigation
+
+description: >
+  Próba zrozumienia zjawisk wykraczających
+  poza racjonalne poznanie poprzez badanie,
+  analizę oraz gromadzenie świadectw.
+
+parent_ideas:
+
+  - idea_unseen_influence
+
+  - idea_hidden_truth
+
+common_works:
+
+  - work_green_tea
+
+related_archetypes:
+
+  - archetype_occult_investigator
+
+common_authors:
+
+  - author_sheridan_le_fanu
+
+influence_score: 88
+
+discovery_difficulty: ADVANCED
+
+importance_notes: >
+  Ważny pomost pomiędzy gotycką grozą
+  a późniejszą tradycją weird fiction.

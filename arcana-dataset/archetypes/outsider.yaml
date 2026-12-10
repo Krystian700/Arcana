@@ -1,0 +1,49 @@
+id: archetype_outsider
+
+type: NARRATIVE_ARCHETYPE
+
+name: Outsider
+
+description: >
+  Bohater funkcjonujący poza głównym nurtem
+  społeczeństwa z powodu pochodzenia,
+  przekonań, doświadczeń lub wiedzy, którą
+  posiada. Jego izolacja daje mu wyjątkową
+  perspektywę, ale jednocześnie oddziela
+  go od innych ludzi.
+
+related_ideas:
+
+  - idea_hidden_truth
+
+  - idea_human_fragility
+
+common_motifs:
+
+  - motif_isolation
+
+representative_authors:
+
+  - author_hp_lovecraft
+
+  - author_arthur_machen
+
+secondary_authors:
+
+  - author_edgar_allan_poe
+
+representative_works: []
+
+primary_paths: []
+
+importance_notes: >
+  Jeden z najczęściej występujących
+  archetypów weird fiction.
+
+influence_score: 82
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

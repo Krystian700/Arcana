@@ -1,0 +1,28 @@
+relation_id: relation_carmilla_to_spiritual_corruption
+
+source: work_carmilla
+
+target: idea_spiritual_corruption
+
+relation_type: EMBODIES
+
+weight: 96
+
+confidence: CONFIRMED
+
+importance: CORE
+
+sources:
+
+  - work_carmilla
+
+curator_comment: >
+  Powolna utrata życiowych sił oraz duchowa
+  degradacja bohaterki stanowią centralny
+  element narracji Carmilli.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

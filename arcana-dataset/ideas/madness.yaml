@@ -1,0 +1,57 @@
+id: idea_madness
+
+type: IDEA
+
+name: Szaleństwo
+
+core_definition: >
+  Stopniowy rozpad zdolności człowieka do
+  racjonalnego postrzegania rzeczywistości.
+  Szaleństwo może być skutkiem obsesji,
+  winy, izolacji, kontaktu z nieznaną wiedzą
+  lub konfrontacji z prawdą przekraczającą
+  możliwości ludzkiego umysłu.
+
+historical_note: >
+  Motyw szaleństwa występował już w literaturze
+  antycznej i gotyckiej, jednak Edgar Allan Poe
+  uczynił go jednym z głównych tematów
+  nowoczesnej grozy psychologicznej.
+  Później został rozwinięty przez Machena,
+  Chambersa i Lovecrafta.
+
+primary_authors:
+
+  - author_edgar_allan_poe
+
+  - author_hp_lovecraft
+
+secondary_authors:
+
+  - author_arthur_machen
+
+  - author_robert_w_chambers
+
+primary_paths:
+
+  - path_birth_of_cosmic_horror
+
+secondary_paths: []
+
+related_ideas:
+
+  - idea_hidden_truth
+
+  - idea_forbidden_knowledge
+
+  - idea_human_fragility
+
+influence_score: 95
+
+discovery_difficulty: BEGINNER
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

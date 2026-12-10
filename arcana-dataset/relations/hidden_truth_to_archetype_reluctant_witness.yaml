@@ -1,0 +1,29 @@
+relation_id: relation_hidden_truth_to_reluctant_witness
+
+source: idea_hidden_truth
+
+target: archetype_reluctant_witness
+
+relation_type: EXPRESSED_BY
+
+weight: 82
+
+confidence: PROBABLE
+
+importance: IMPORTANT
+
+sources:
+
+  - work_green_tea
+
+  - work_the_familiar
+
+curator_comment: >
+  Reluctant Witness pełni funkcję obserwatora,
+  który stopniowo odsłania ukrytą prawdę.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

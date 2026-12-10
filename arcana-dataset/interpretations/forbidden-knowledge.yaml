@@ -1,0 +1,26 @@
+idea_id: idea_forbidden_knowledge
+
+interpretations:
+
+  - author_id: author_hp_lovecraft
+
+    title: Lovecraft Interpretation
+
+    summary: >
+      Wiedza prowadzi do odkrycia
+      niepoznawalnej prawdy o kosmosie.
+
+  - author_id: author_jorge_luis_borges
+
+    title: Borges Interpretation
+
+    summary: >
+      Wiedza jest nieskończonym labiryntem.
+
+  - author_id: author_umberto_eco
+
+    title: Eco Interpretation
+
+    summary: >
+      Wiedza jest związana z interpretacją
+      i władzą.

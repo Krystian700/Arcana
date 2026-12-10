@@ -1,0 +1,27 @@
+relation_id: relation_spiritual_corruption_to_corrupted_innocent
+
+source: idea_spiritual_corruption
+
+target: archetype_corrupted_innocent
+
+relation_type: EXPRESSED_BY
+
+weight: 98
+
+confidence: CONFIRMED
+
+importance: CORE
+
+sources:
+
+  - work_carmilla
+
+curator_comment: >
+  Corrupted Innocent stanowi bezpośrednią
+  personifikację idei Spiritual Corruption.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

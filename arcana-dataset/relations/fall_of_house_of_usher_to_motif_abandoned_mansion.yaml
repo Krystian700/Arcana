@@ -1,0 +1,287 @@
+- relation_id: rel_usher_abandoned_mansion
+
+  source: work_fall_of_house_of_usher
+
+  target: motif_abandoned_mansion
+
+  relation_type: USES_MOTIF
+
+  weight: 100
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  curator_comment: >
+    Dom Usherów stanowi klasyczną realizację
+    motywu Opuszczonej Rezydencji.
+
+  version: 1
+
+---
+
+- relation_id: rel_usher_family_decay
+
+  source: work_fall_of_house_of_usher
+
+  target: motif_family_decay
+
+  relation_type: USES_MOTIF
+
+  weight: 97
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  curator_comment: >
+    Degeneracja rodu Usherów jest centralnym
+    elementem narracji.
+
+  version: 1
+
+---
+
+- relation_id: rel_usher_isolation
+
+  source: work_fall_of_house_of_usher
+
+  target: motif_isolation
+
+  relation_type: USES_MOTIF
+
+  weight: 82
+
+  confidence: CONFIRMED
+
+  importance: IMPORTANT
+
+  version: 1
+
+---
+
+- relation_id: rel_telltale_unreliable_narrator
+
+  source: work_tell_tale_heart
+
+  target: motif_unreliable_narrator
+
+  relation_type: USES_MOTIF
+
+  weight: 100
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  curator_comment: >
+    Jedna z najbardziej charakterystycznych
+    realizacji motywu Niewiarygodnego Narratora.
+
+  version: 1
+
+---
+
+- relation_id: rel_telltale_obsession
+
+  source: work_tell_tale_heart
+
+  target: motif_obsession
+
+  relation_type: USES_MOTIF
+
+  weight: 96
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  version: 1
+
+---
+
+- relation_id: rel_telltale_guilt
+
+  source: work_tell_tale_heart
+
+  target: motif_guilt
+
+  relation_type: USES_MOTIF
+
+  weight: 88
+
+  confidence: CONFIRMED
+
+  importance: IMPORTANT
+
+  version: 1
+
+---
+
+- relation_id: rel_blackcat_obsession
+
+  source: work_black_cat
+
+  target: motif_obsession
+
+  relation_type: USES_MOTIF
+
+  weight: 95
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  version: 1
+
+---
+
+- relation_id: rel_blackcat_guilt
+
+  source: work_black_cat
+
+  target: motif_guilt
+
+  relation_type: USES_MOTIF
+
+  weight: 93
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  version: 1
+
+---
+
+- relation_id: rel_blackcat_unreliable_narrator
+
+  source: work_black_cat
+
+  target: motif_unreliable_narrator
+
+  relation_type: USES_MOTIF
+
+  weight: 85
+
+  confidence: CONFIRMED
+
+  importance: IMPORTANT
+
+  version: 1
+
+---
+
+- relation_id: rel_reddeath_inevitable_death
+
+  source: work_masque_of_red_death
+
+  target: motif_inevitable_death
+
+  relation_type: USES_MOTIF
+
+  weight: 100
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  curator_comment: >
+    Motyw Nieuchronnej Śmierci stanowi centralną
+    oś całej alegorii.
+
+  version: 1
+
+---
+
+- relation_id: rel_reddeath_isolation
+
+  source: work_masque_of_red_death
+
+  target: motif_isolation
+
+  relation_type: USES_MOTIF
+
+  weight: 84
+
+  confidence: CONFIRMED
+
+  importance: IMPORTANT
+
+  version: 1
+
+---
+
+- relation_id: rel_pym_journey_unknown
+
+  source: work_arthur_gordon_pym
+
+  target: motif_journey_into_unknown
+
+  relation_type: USES_MOTIF
+
+  weight: 100
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  curator_comment: >
+    Jeden z najważniejszych przykładów motywu
+    Podróży w Nieznane w XIX-wiecznej literaturze.
+
+  version: 1
+
+---
+
+- relation_id: rel_pym_shipwreck
+
+  source: work_arthur_gordon_pym
+
+  target: motif_shipwreck
+
+  relation_type: USES_MOTIF
+
+  weight: 95
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  version: 1
+
+---
+
+- relation_id: rel_pym_survival
+
+  source: work_arthur_gordon_pym
+
+  target: motif_survival
+
+  relation_type: USES_MOTIF
+
+  weight: 89
+
+  confidence: CONFIRMED
+
+  importance: IMPORTANT
+
+  version: 1
+
+---
+
+- relation_id: rel_pym_polar_mystery
+
+  source: work_arthur_gordon_pym
+
+  target: motif_polar_mystery
+
+  relation_type: USES_MOTIF
+
+  weight: 87
+
+  confidence: CONFIRMED
+
+  importance: IMPORTANT
+
+  version: 1

@@ -1,0 +1,17 @@
+work_id: work_fall_of_house_of_usher
+
+title: The Fall of the House of Usher
+
+author_id: author_edgar_allan_poe
+
+year: 1839
+
+language: en
+
+public_domain: true
+
+source:
+
+  provider: Project Gutenberg
+
+  url: https://www.gutenberg.org/
