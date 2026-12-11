@@ -1,0 +1,28 @@
+relation_id: relation_the_familiar_to_idea_hidden_evil
+
+source: work_the_familiar
+
+target: idea_hidden_evil
+
+relation_type: EMBODIES
+
+weight: 84
+
+confidence: CONFIRMED
+
+importance: IMPORTANT
+
+sources:
+
+  - work_the_familiar
+
+curator_comment: >
+  Zagrożenie pozostaje przez długi czas
+  niewidoczne i trudne do jednoznacznego
+  rozpoznania.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

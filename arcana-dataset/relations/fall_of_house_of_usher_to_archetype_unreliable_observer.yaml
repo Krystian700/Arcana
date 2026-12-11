@@ -1,0 +1,23 @@
+- relation_id: relation_fall_of_house_of_usher_to_archetype_unreliable_observer
+
+  source: work_fall_of_house_of_usher
+
+  target: archetype_unreliable_observer
+
+  relation_type: INSTANCE_OF_ARCHETYPE
+
+  weight: 60
+
+  confidence: PROBABLE
+
+  importance: SUPPORTING
+
+  sources:
+
+    - Literary Analysis
+
+  curator_comment: >
+    Narracja pozostawia pewną niejednoznaczność
+    interpretacyjną dotyczącą charakteru wydarzeń.
+
+  version: 1

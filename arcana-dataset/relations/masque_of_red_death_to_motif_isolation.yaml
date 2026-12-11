@@ -1,0 +1,15 @@
+- relation_id: relation_masque_of_red_death_to_motif_isolation
+
+  source: work_masque_of_red_death
+
+  target: motif_isolation
+
+  relation_type: USES_MOTIF
+
+  weight: 84
+
+  confidence: CONFIRMED
+
+  importance: IMPORTANT
+
+  version: 1.1

@@ -1,0 +1,19 @@
+- relation_id: relation_fall_of_house_of_usher_to_motif_family_decay.yaml
+
+  source: work_fall_of_house_of_usher
+
+  target: motif_family_decay
+
+  relation_type: USES_MOTIF
+
+  weight: 97
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  curator_comment: >
+    Degeneracja rodu Usherów jest centralnym
+    elementem narracji.
+
+  version: 1.1

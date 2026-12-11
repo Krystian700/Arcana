@@ -1,0 +1,19 @@
+- relation_id: relation_arthur_gordon_pym_to_motif_journey_into_unknown
+
+  source: work_arthur_gordon_pym
+
+  target: motif_journey_into_unknown
+
+  relation_type: USES_MOTIF
+
+  weight: 100
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  curator_comment: >
+    Jeden z najważniejszych przykładów motywu
+    Podróży w Nieznane w XIX-wiecznej literaturze.
+
+  version: 1.1

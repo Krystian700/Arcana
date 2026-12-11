@@ -1,0 +1,31 @@
+relation_id: relation_green_tea_to_motif_occult_investigation
+
+source: work_green_tea
+
+target: motif_occult_investigation
+
+relation_type: USES_MOTIF
+
+weight: 98
+
+confidence: CONFIRMED
+
+importance: CORE
+
+sources:
+
+  - work_green_tea
+
+curator_comment: >
+  Green Tea jest jedną z najwcześniejszych
+  i najważniejszych realizacji motywu
+  Occult Investigation w literaturze grozy.
+  Znaczna część narracji skupia się na próbie
+  zrozumienia i wyjaśnienia nadnaturalnych
+  doświadczeń Jenningsa.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

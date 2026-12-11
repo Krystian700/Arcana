@@ -1,0 +1,15 @@
+- relation_id: relation_tell_tale_heart_to_motif_obsession
+
+  source: work_tell_tale_heart
+
+  target: motif_obsession
+
+  relation_type: USES_MOTIF
+
+  weight: 96
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  version: 1.1

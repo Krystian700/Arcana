@@ -1,0 +1,29 @@
+relation_id: relation_uncle_silas_to_archetype_corrupted_innocent
+
+source: work_uncle_silas
+
+target: archetype_corrupted_innocent
+
+relation_type: INSTANCE_OF_ARCHETYPE
+
+weight: 81
+
+confidence: PROBABLE
+
+importance: IMPORTANT
+
+sources:
+
+  - work_uncle_silas
+
+curator_comment: >
+  Powieść eksploruje możliwość moralnej
+  i psychologicznej degradacji niewinnych
+  bohaterów znajdujących się pod wpływem
+  ukrytego zła.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

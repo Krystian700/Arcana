@@ -1,0 +1,19 @@
+- relation_id: relation_masque_of_red_death_to_motif_inevitable_death
+
+  source: work_masque_of_red_death
+
+  target: motif_inevitable_death
+
+  relation_type: USES_MOTIF
+
+  weight: 100
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  curator_comment: >
+    Motyw Nieuchronnej Śmierci stanowi centralną
+    oś całej alegorii.
+
+  version: 1.1

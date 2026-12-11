@@ -1,0 +1,27 @@
+relation_id: relation_the_familiar_to_archetype_reluctant_witness
+
+source: work_the_familiar
+
+target: archetype_reluctant_witness
+
+relation_type: INSTANCE_OF_ARCHETYPE
+
+weight: 97
+
+confidence: CONFIRMED
+
+importance: CORE
+
+sources:
+
+  - work_the_familiar
+
+curator_comment: >
+  Główny bohater pełni klasyczną rolę
+  Reluctant Witness.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

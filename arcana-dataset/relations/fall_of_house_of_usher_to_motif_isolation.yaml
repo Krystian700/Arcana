@@ -1,0 +1,15 @@
+- relation_id: relation_fall_of_house_of_usher_to_motif_isolation
+
+  source: work_fall_of_house_of_usher
+
+  target: motif_isolation
+
+  relation_type: USES_MOTIF
+
+  weight: 82
+
+  confidence: CONFIRMED
+
+  importance: IMPORTANT
+
+  version: 1.1

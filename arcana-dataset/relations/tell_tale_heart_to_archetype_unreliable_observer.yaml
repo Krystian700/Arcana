@@ -1,0 +1,24 @@
+- relation_id: relation_tell_tale_heart_to_archetype_unreliable_observer
+
+  source: work_tell_tale_heart
+
+  target: archetype_unreliable_observer
+
+  relation_type: INSTANCE_OF_ARCHETYPE
+
+  weight: 100
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  sources:
+
+    - Literary Analysis
+
+  curator_comment: >
+    Jedna z najbardziej charakterystycznych
+    realizacji archetypu Niewiarygodnego
+    Obserwatora w historii literatury.
+
+  version: 1

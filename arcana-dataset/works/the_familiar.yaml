@@ -1,0 +1,78 @@
+id: work_the_familiar
+
+type: WORK
+
+title: The Familiar
+
+author_id: author_sheridan_le_fanu
+
+year: 1872
+
+work_type: SHORT_STORY
+
+public_domain: true
+
+reading_time_minutes: 70
+
+summary: >
+  Historia kapitana Bartona, który po serii
+  niepokojących wydarzeń zaczyna doświadczać
+  obecności tajemniczej istoty podążającej za nim
+  przez kolejne etapy życia. Narracja rozwija
+  motywy prześladowania, niewytłumaczalnego wpływu
+  oraz stopniowego odkrywania sił pozostających
+  poza granicami racjonalnego rozumienia.
+
+  The Familiar należy do najważniejszych opowiadań
+  nadnaturalnych Sheridan Le Fanu i stanowi
+  rozwinięcie tematów obecnych później w Green Tea
+  i weird fiction końca XIX wieku.
+
+influence_score: 85
+
+discovery_difficulty: INTERMEDIATE
+
+primary_ideas:
+
+  - idea_unseen_influence
+
+  - idea_hidden_truth
+
+secondary_ideas:
+
+  - idea_hidden_evil
+
+  - idea_human_fragility
+
+primary_motifs:
+
+  - motif_supernatural_visitor
+
+  - motif_occult_investigation
+
+secondary_motifs:
+
+  - motif_isolation
+
+  - motif_hidden_predator
+
+primary_universes: []
+
+primary_locations: []
+
+related_paths:
+
+  - path_birth_of_cosmic_horror
+
+importance_notes: >
+  The Familiar stanowi ważne ogniwo rozwoju
+  motywów nadnaturalnego prześladowania oraz
+  niewidzialnego wpływu, które później zostaną
+  rozwinięte przez Arthura Machena oraz autorów
+  weird fiction.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

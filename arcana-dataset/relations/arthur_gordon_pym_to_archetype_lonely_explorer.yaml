@@ -1,0 +1,25 @@
+- relation_id: relation_arthur_gordon_pym_to_archetype_lonely_explorer
+
+  source: work_arthur_gordon_pym
+
+  target: archetype_lonely_explorer
+
+  relation_type: INSTANCE_OF_ARCHETYPE
+
+  weight: 100
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  sources:
+
+    - Literary Analysis
+    - Maritime Fiction Scholarship
+
+  curator_comment: >
+    Arthur Gordon Pym stanowi jeden z pierwszych
+    wielkich archetypów Samotnego Odkrywcy
+    w nowoczesnej literaturze fantastycznej.
+
+  version: 1.1

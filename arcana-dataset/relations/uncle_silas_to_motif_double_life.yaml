@@ -1,0 +1,27 @@
+relation_id: relation_uncle_silas_to_motif_double_life
+
+source: work_uncle_silas
+
+target: motif_double_life
+
+relation_type: USES_MOTIF
+
+weight: 98
+
+confidence: CONFIRMED
+
+importance: CORE
+
+sources:
+
+  - work_uncle_silas
+
+curator_comment: >
+  Double Life stanowi główny mechanizm
+  realizacji idei Dual Identity w powieści.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

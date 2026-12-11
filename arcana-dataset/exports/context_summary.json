@@ -1,0 +1,375 @@
+{
+  "objects": {
+    "authors": [
+      {
+        "file": "authors/author_sheridan_le_fanu.yaml",
+        "id": "author_sheridan_le_fanu"
+      },
+      {
+        "file": "authors/edgar-allan-poe.yaml",
+        "id": "author_edgar_allan_poe"
+      },
+      {
+        "file": "authors/hp-lovecraft.yaml",
+        "id": "author_hp_lovecraft"
+      }
+    ],
+    "works": [
+      {
+        "file": "works/arthur-gordon-pym.yaml",
+        "id": "work_arthur_gordon_pym"
+      },
+      {
+        "file": "works/black-cat.yaml",
+        "id": "work_black_cat"
+      },
+      {
+        "file": "works/call-of-cthulhu.yaml",
+        "id": "work_call_of_cthulhu"
+      },
+      {
+        "file": "works/carmilla.yaml",
+        "id": "work_carmilla"
+      },
+      {
+        "file": "works/fall-of-house-of-usher.yaml",
+        "id": "work_fall_of_house_of_usher"
+      },
+      {
+        "file": "works/masque-of-red-death.yaml",
+        "id": "work_masque_of_red_death"
+      },
+      {
+        "file": "works/tell-tale-heart.yaml",
+        "id": "work_tell_tale_heart"
+      }
+    ],
+    "ideas": [
+      {
+        "file": "ideas/cosmic-indifference.yaml",
+        "id": "idea_cosmic_indifference"
+      },
+      {
+        "file": "ideas/dual_identity.yaml",
+        "id": "idea_dual_identity"
+      },
+      {
+        "file": "ideas/forbidden-knowledge.yaml",
+        "id": "idea_forbidden_knowledge"
+      },
+      {
+        "file": "ideas/hidden-truth.yaml",
+        "id": "idea_hidden_truth"
+      },
+      {
+        "file": "ideas/hidden_evil.yaml",
+        "id": "idea_hidden_evil"
+      },
+      {
+        "file": "ideas/human-fragility.yaml",
+        "id": "idea_human_fragility"
+      },
+      {
+        "file": "ideas/madness.yaml",
+        "id": "idea_madness"
+      },
+      {
+        "file": "ideas/spiritual_corruption.yaml",
+        "id": "idea_spiritual_corruption"
+      },
+      {
+        "file": "ideas/unknown-world.yaml",
+        "id": "idea_unknown_world"
+      },
+      {
+        "file": "ideas/unseen_influence.yaml",
+        "id": "idea_unseen_influence"
+      }
+    ],
+    "motifs": [
+      {
+        "file": "motifs/abandoned-mansion.yaml",
+        "id": "motif_abandoned_mansion"
+      },
+      {
+        "file": "motifs/double_life.yaml",
+        "id": "motif_double_life"
+      },
+      {
+        "file": "motifs/family-decay.yaml",
+        "id": "motif_family_decay"
+      },
+      {
+        "file": "motifs/forbidden-book.yaml",
+        "id": "motif_forbidden_book"
+      },
+      {
+        "file": "motifs/guilt.yaml",
+        "id": "motif_guilt"
+      },
+      {
+        "file": "motifs/hidden-library.yaml",
+        "id": "motif_hidden_library"
+      },
+      {
+        "file": "motifs/hidden-world.yaml",
+        "id": "motif_hidden_world"
+      },
+      {
+        "file": "motifs/hidden_predator.yaml",
+        "id": "motif_hidden_predator"
+      },
+      {
+        "file": "motifs/inevitable-death.yaml",
+        "id": "motif_inevitable_death"
+      },
+      {
+        "file": "motifs/isolation.yaml",
+        "id": "motif_isolation"
+      },
+      {
+        "file": "motifs/journey-into-unknown.yaml",
+        "id": "motif_journey_into_unknown"
+      },
+      {
+        "file": "motifs/lost-land.yaml",
+        "id": "motif_lost_land"
+      },
+      {
+        "file": "motifs/obsession.yaml",
+        "id": "motif_obsession"
+      },
+      {
+        "file": "motifs/occult_investigation.yaml",
+        "id": "motif_occult_investigation"
+      },
+      {
+        "file": "motifs/polar-mystery.yaml",
+        "id": "motif_polar_mystery"
+      },
+      {
+        "file": "motifs/possession.yaml",
+        "id": "motif_possession"
+      },
+      {
+        "file": "motifs/secret-cult.yaml",
+        "id": "motif_secret_cult"
+      },
+      {
+        "file": "motifs/secret-manuscript.yaml",
+        "id": "motif_secret_manuscript"
+      },
+      {
+        "file": "motifs/shipwreck.yaml",
+        "id": "motif_shipwreck"
+      },
+      {
+        "file": "motifs/slow_corruption.yaml",
+        "id": "motif_slow_corruption"
+      },
+      {
+        "file": "motifs/supernatural_visitor.yaml",
+        "id": "motif_supernatural_visitor"
+      },
+      {
+        "file": "motifs/survival.yaml",
+        "id": "motif_survival"
+      },
+      {
+        "file": "motifs/unreliable-narrator.yaml",
+        "id": "motif_unreliable_narrator"
+      }
+    ],
+    "archetypes": [
+      {
+        "file": "archetypes/corrupted_innocent.yaml",
+        "id": "archetype_corrupted_innocent"
+      },
+      {
+        "file": "archetypes/fallen_aristocrat.yaml",
+        "id": "archetype_fallen_aristocrat"
+      },
+      {
+        "file": "archetypes/hidden_predator.yaml",
+        "id": "archetype_hidden_predator"
+      },
+      {
+        "file": "archetypes/last-guardian.yaml",
+        "id": "archetype_last_guardian"
+      },
+      {
+        "file": "archetypes/lonely-explorer.yaml",
+        "id": "archetype_lonely_explorer"
+      },
+      {
+        "file": "archetypes/mad-scholar.yaml",
+        "id": "archetype_mad_scholar"
+      },
+      {
+        "file": "archetypes/occult_investigator.yaml",
+        "id": "archetype_occult_investigator"
+      },
+      {
+        "file": "archetypes/outsider.yaml",
+        "id": "archetype_outsider"
+      },
+      {
+        "file": "archetypes/reluctant_witness.yaml",
+        "id": "archetype_reluctant_witness"
+      },
+      {
+        "file": "archetypes/seeker-of-forbidden-truth.yaml",
+        "id": "archetype_seeker_of_forbidden_truth"
+      },
+      {
+        "file": "archetypes/unreliable-observer.yaml",
+        "id": "archetype_unreliable_observer"
+      }
+    ],
+    "movements": [
+      {
+        "file": "movements/gothic-horror.yaml",
+        "id": "movement_gothic_horror"
+      },
+      {
+        "file": "movements/weird-fiction.yaml",
+        "id": "movement_weird_fiction"
+      }
+    ],
+    "relations": [
+      {
+        "file": "relations/arthur_gordon_pym_to_idea_unknown_world.yaml"
+      },
+      {
+        "file": "relations/carmilla_to_archetype_corrupted_innocent.yaml",
+        "relation_id": "relation_carmilla_to_corrupted_innocent"
+      },
+      {
+        "file": "relations/carmilla_to_archetype_hidden_predator.yaml",
+        "relation_id": "relation_carmilla_to_hidden_predator"
+      },
+      {
+        "file": "relations/carmilla_to_archetype_reluctant_witness.yaml",
+        "relation_id": "relation_carmilla_to_reluctant_witness"
+      },
+      {
+        "file": "relations/carmilla_to_idea_dual_identity.yaml",
+        "relation_id": "relation_carmilla_to_dual_identity"
+      },
+      {
+        "file": "relations/carmilla_to_idea_hidden_evil.yaml",
+        "relation_id": "relation_carmilla_to_hidden_evil"
+      },
+      {
+        "file": "relations/carmilla_to_idea_hidden_truth.yaml",
+        "relation_id": "relation_carmilla_to_hidden_truth"
+      },
+      {
+        "file": "relations/carmilla_to_idea_spiritual_corruption.yaml",
+        "relation_id": "relation_carmilla_to_spiritual_corruption"
+      },
+      {
+        "file": "relations/carmilla_to_idea_unseen_influence.yaml",
+        "relation_id": "relation_carmilla_to_unseen_influence"
+      },
+      {
+        "file": "relations/carmilla_to_motif_hidden_predator.yaml",
+        "relation_id": "relation_carmilla_to_motif_hidden_predator"
+      },
+      {
+        "file": "relations/carmilla_to_motif_hidden_world.yaml",
+        "relation_id": "relation_carmilla_to_hidden_world"
+      },
+      {
+        "file": "relations/carmilla_to_motif_possession.yaml",
+        "relation_id": "relation_carmilla_to_possession"
+      },
+      {
+        "file": "relations/carmilla_to_motif_slow_corruption.yaml",
+        "relation_id": "relation_carmilla_to_slow_corruption"
+      },
+      {
+        "file": "relations/carmilla_to_motif_supernatural_visitor.yaml",
+        "relation_id": "relation_carmilla_to_supernatural_visitor"
+      },
+      {
+        "file": "relations/dual_identity_to_archetype_hidden_predator.yaml",
+        "relation_id": "relation_dual_identity_to_archetype_hidden_predator"
+      },
+      {
+        "file": "relations/dual_identity_to_motif_double_life.yaml",
+        "relation_id": "relation_dual_identity_to_motif_double_life"
+      },
+      {
+        "file": "relations/dual_identity_to_motif_hidden_predator.yaml",
+        "relation_id": "relation_dual_identity_to_motif_hidden_predator"
+      },
+      {
+        "file": "relations/edgar_allan_poe_to_author_hp_lovecraft.yaml"
+      },
+      {
+        "file": "relations/edgar_allan_poe_to_idea_madness.yaml"
+      },
+      {
+        "file": "relations/edgar_allan_poe_to_work_fall_of_house_of_usher.yaml"
+      },
+      {
+        "file": "relations/forbidden_knowledge_to_archetype_seeker_of_forbidden_truth.yaml"
+      },
+      {
+        "file": "relations/hidden_evil_to_archetype_hidden_predator.yaml",
+        "relation_id": "relation_hidden_evil_to_archetype_hidden_predator"
+      },
+      {
+        "file": "relations/hidden_evil_to_motif_hidden_predator.yaml",
+        "relation_id": "relation_hidden_evil_to_motif_hidden_predator"
+      },
+      {
+        "file": "relations/hidden_evil_to_motif_supernatural_visitor.yaml",
+        "relation_id": "relation_hidden_evil_to_supernatural_visitor"
+      },
+      {
+        "file": "relations/hidden_truth_to_archetype_reluctant_witness.yaml",
+        "relation_id": "relation_hidden_truth_to_reluctant_witness"
+      },
+      {
+        "file": "relations/spiritual_corruption_to_archetype_corrupted_innocent.yaml",
+        "relation_id": "relation_spiritual_corruption_to_archetype_corrupted_innocent"
+      },
+      {
+        "file": "relations/spiritual_corruption_to_motif_possession.yaml",
+        "relation_id": "relation_spiritual_corruption_to_motif_possession"
+      },
+      {
+        "file": "relations/spiritual_corruption_to_motif_slow_corruption.yaml",
+        "relation_id": "relation_spiritual_corruption_to_motif_slow_corruption"
+      },
+      {
+        "file": "relations/unseen_influence_to_archetype_occult_investigator.yaml",
+        "relation_id": "relation_unseen_influence_to_archetype_occult_investigator"
+      },
+      {
+        "file": "relations/unseen_influence_to_archetype_reluctant_witness.yaml",
+        "relation_id": "relation_unseen_influence_to_archetype_reluctant_witness"
+      },
+      {
+        "file": "relations/unseen_influence_to_motif_occult_investigation.yaml",
+        "relation_id": "relation_unseen_influence_to_motif_occult_investigation"
+      },
+      {
+        "file": "relations/unseen_influence_to_motif_possession.yaml",
+        "relation_id": "relation_unseen_influence_to_motif_possession"
+      }
+    ]
+  },
+  "counts": {
+    "authors": 3,
+    "works": 7,
+    "ideas": 10,
+    "motifs": 23,
+    "archetypes": 11,
+    "movements": 2,
+    "relations": 32
+  },
+  "total_objects": 56
+}

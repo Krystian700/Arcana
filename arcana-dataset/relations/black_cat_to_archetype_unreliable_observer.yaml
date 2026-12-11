@@ -1,0 +1,24 @@
+- relation_id: relation_black_cat_to_archetype_unreliable_observer.
+
+  source: work_black_cat
+
+  target: archetype_unreliable_observer
+
+  relation_type: INSTANCE_OF_ARCHETYPE
+
+  weight: 97
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  sources:
+
+    - Literary Analysis
+
+  curator_comment: >
+    Narrator rekonstruuje własny upadek
+    moralny i psychiczny, pozostając
+    nie w pełni wiarygodnym świadkiem.
+
+  version: 1.1

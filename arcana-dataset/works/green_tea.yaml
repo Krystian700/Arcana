@@ -1,0 +1,81 @@
+id: work_green_tea
+
+type: WORK
+
+title: Green Tea
+
+author_id: author_sheridan_le_fanu
+
+year: 1869
+
+work_type: SHORT_STORY
+
+public_domain: true
+
+reading_time_minutes: 90
+
+summary: >
+  Historia pastora Jenningsa, który po serii
+  niezwykłych doświadczeń zaczyna dostrzegać
+  tajemniczą małpę niewidoczną dla innych ludzi.
+  Próby racjonalnego wyjaśnienia zjawiska prowadzą
+  do stopniowego rozpadu poczucia bezpieczeństwa,
+  wątpliwości dotyczących natury rzeczywistości
+  oraz konfrontacji z siłami pozostającymi poza
+  granicami ludzkiego poznania.
+
+  Green Tea należy do najważniejszych opowiadań
+  Sheridan Le Fanu i stanowi jedno z dzieł
+  przygotowujących grunt pod późniejszą
+  weird fiction.
+
+influence_score: 91
+
+discovery_difficulty: INTERMEDIATE
+
+primary_ideas:
+
+  - idea_unseen_influence
+
+  - idea_hidden_truth
+
+secondary_ideas:
+
+  - idea_spiritual_corruption
+
+  - idea_madness
+
+primary_motifs:
+
+  - motif_occult_investigation
+
+  - motif_possession
+
+secondary_motifs:
+
+  - motif_isolation
+
+primary_universes: []
+
+primary_locations: []
+
+related_paths:
+
+  - path_birth_of_cosmic_horror
+
+  - path_history_of_forbidden_knowledge
+
+importance_notes: >
+  Green Tea stanowi jedno z pierwszych
+  nowoczesnych opowiadań grozy badających
+  możliwość istnienia sił oddziałujących
+  na człowieka poza granicami normalnej
+  percepcji. Utwór tworzy ważny pomost
+  między gotycyzmem Le Fanu a późniejszą
+  tradycją Machena i Lovecrafta.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

@@ -1,0 +1,28 @@
+relation_id: relation_green_tea_to_archetype_occult_investigator
+
+source: work_green_tea
+
+target: archetype_occult_investigator
+
+relation_type: INSTANCE_OF_ARCHETYPE
+
+weight: 96
+
+confidence: CONFIRMED
+
+importance: CORE
+
+sources:
+
+  - work_green_tea
+
+curator_comment: >
+  Główny bohater oraz osoby próbujące
+  wyjaśnić jego doświadczenia realizują
+  archetyp Occult Investigator.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

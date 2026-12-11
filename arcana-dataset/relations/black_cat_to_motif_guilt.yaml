@@ -1,0 +1,15 @@
+- relation_id: relation_black_cat_to_motif_guilt
+
+  source: work_black_cat
+
+  target: motif_guilt
+
+  relation_type: USES_MOTIF
+
+  weight: 93
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  version: 1.1

@@ -1,0 +1,23 @@
+relation_id: relation_the_familiar_to_motif_isolation
+
+source: work_the_familiar
+
+target: motif_isolation
+
+relation_type: USES_MOTIF
+
+weight: 81
+
+confidence: CONFIRMED
+
+importance: IMPORTANT
+
+sources:
+
+  - work_the_familiar
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

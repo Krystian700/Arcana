@@ -1,0 +1,24 @@
+- relation_id: relation_arthur_gordon_pym_to_archetype_seeker_of_forbidden_truth
+
+  source: work_arthur_gordon_pym
+
+  target: archetype_seeker_of_forbidden_truth
+
+  relation_type: INSTANCE_OF_ARCHETYPE
+
+  weight: 82
+
+  confidence: CONFIRMED
+
+  importance: IMPORTANT
+
+  sources:
+
+    - Literary Analysis
+
+  curator_comment: >
+    Odkrywanie nieznanych obszarów świata prowadzi
+    bohatera ku stopniowemu odsłanianiu ukrytej
+    rzeczywistości i tajemnicy.
+
+  version: 1.1

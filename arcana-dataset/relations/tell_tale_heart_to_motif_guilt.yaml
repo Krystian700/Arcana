@@ -1,0 +1,15 @@
+- relation_id: relation_tell_tale_heart_to_motif_guilt
+
+  source: work_tell_tale_heart
+
+  target: motif_guilt
+
+  relation_type: USES_MOTIF
+
+  weight: 88
+
+  confidence: CONFIRMED
+
+  importance: IMPORTANT
+
+  version: 1.1

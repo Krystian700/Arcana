@@ -1,0 +1,28 @@
+relation_id: relation_uncle_silas_to_idea_hidden_evil
+
+source: work_uncle_silas
+
+target: idea_hidden_evil
+
+relation_type: EMBODIES
+
+weight: 98
+
+confidence: CONFIRMED
+
+importance: CORE
+
+sources:
+
+  - work_uncle_silas
+
+curator_comment: >
+  Hidden Evil stanowi centralną ideę powieści.
+  Zagrożenie wynika przede wszystkim z ukrytej
+  natury człowieka, a nie z sił nadnaturalnych.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

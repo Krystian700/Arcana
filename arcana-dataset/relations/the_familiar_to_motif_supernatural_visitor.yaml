@@ -1,0 +1,27 @@
+relation_id: relation_the_familiar_to_motif_supernatural_visitor
+
+source: work_the_familiar
+
+target: motif_supernatural_visitor
+
+relation_type: USES_MOTIF
+
+weight: 97
+
+confidence: CONFIRMED
+
+importance: CORE
+
+sources:
+
+  - work_the_familiar
+
+curator_comment: >
+  Nadnaturalna obecność stanowi główny motor
+  wydarzeń całej historii.
+
+version: 1.1
+
+created_at: 2026-12-06
+
+updated_at: 2026-12-06

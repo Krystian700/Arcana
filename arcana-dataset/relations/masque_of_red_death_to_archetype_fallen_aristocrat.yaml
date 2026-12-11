@@ -1,0 +1,24 @@
+- relation_id: relation_masque_of_red_death_to_archetype_fallen_aristocrat
+
+  source: work_masque_of_red_death
+
+  target: archetype_fallen_aristocrat
+
+  relation_type: INSTANCE_OF_ARCHETYPE
+
+  weight: 91
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  sources:
+
+    - Literary Analysis
+
+  curator_comment: >
+    Książę Prospero reprezentuje elitę próbującą
+    odizolować się od rzeczywistości i uniknąć
+    nieuchronnego losu.
+
+  version: 1.1

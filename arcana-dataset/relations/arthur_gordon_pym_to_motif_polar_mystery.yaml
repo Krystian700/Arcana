@@ -1,0 +1,15 @@
+- relation_id: relation_arthur_gordon_pym_to_motif_polar_mystery
+
+  source: work_arthur_gordon_pym
+
+  target: motif_polar_mystery
+
+  relation_type: USES_MOTIF
+
+  weight: 87
+
+  confidence: CONFIRMED
+
+  importance: IMPORTANT
+
+  version: 1.1

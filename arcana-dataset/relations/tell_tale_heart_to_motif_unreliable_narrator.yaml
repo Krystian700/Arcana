@@ -1,0 +1,19 @@
+- relation_id: relation_tell_tale_heart_to_motif_unreliable_narrator
+
+  source: work_tell_tale_heart
+
+  target: motif_unreliable_narrator
+
+  relation_type: USES_MOTIF
+
+  weight: 100
+
+  confidence: CONFIRMED
+
+  importance: CORE
+
+  curator_comment: >
+    Jedna z najbardziej charakterystycznych
+    realizacji motywu Niewiarygodnego Narratora.
+
+  version: 1.1
